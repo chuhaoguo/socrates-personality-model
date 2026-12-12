@@ -1,0 +1,125 @@
+{
+ "test": {
+  "P": 0.8501168277821047,
+  "S": 0.783254619652437,
+  "P_Fowler": 0.8942307692307692,
+  "P_Shorey": 0.6994928148774302
+ },
+ "per_work": {
+  "P:Apology": 0.833,
+  "P:Cratylus": 0.935,
+  "P:Crito": 1.0,
+  "P:Euthyphro": 1.0,
+  "P:Hippias Major": 0.923,
+  "P:Hippias Minor": 0.857,
+  "P:Phaedrus": 0.897,
+  "P:Philebus": 0.929,
+  "P:Republic 1": 0.429,
+  "P:Republic 10": 1.0,
+  "P:Republic 2": 0.833,
+  "P:Republic 3": 1.0,
+  "P:Republic 4": 0.947,
+  "P:Republic 5": 0.955,
+  "P:Republic 6": 1.0,
+  "P:Republic 7": 1.0,
+  "P:Republic 8": 1.0,
+  "P:Republic 9": 1.0,
+  "P:Theaetetus": 0.81,
+  "S:Alcibiades 1": 0.718,
+  "S:Alcibiades 2": 0.625,
+  "S:Cratylus": 0.765,
+  "S:Crito": 0.714,
+  "S:Euthyphro": 0.706,
+  "S:Gorgias": 0.764,
+  "S:Hipparchus": 0.778,
+  "S:Hippias Major": 0.81,
+  "S:Hippias Minor": 0.846,
+  "S:Ion": 0.667,
+  "S:Laches": 0.722,
+  "S:Menexenus": 0.667,
+  "S:Meno": 0.727,
+  "S:Minos": 0.867,
+  "S:Phaedrus": 0.654,
+  "S:Philebus": 0.622,
+  "S:Theaetetus": 0.607,
+  "S:Theages": 0.583
+ },
+ "probes": {
+  "P": [
+   {
+    "text": "Tell me then, NAME, what is courage? For I confess that I myself do not know.",
+    "expected": 0,
+    "p_class1": 0.034,
+    "correct": 1
+   },
+   {
+    "text": "No one does wrong willingly; whoever errs does so out of ignorance of the good.",
+    "expected": 0,
+    "p_class1": 0.027,
+    "correct": 1
+   },
+   {
+    "text": "I would rather suffer injustice than commit it, and I will not change my ways even if I am put to death.",
+    "expected": 0,
+    "p_class1": 0.032,
+    "correct": 1
+   },
+   {
+    "text": "Then you have not yet told me what piety itself is, but only something that happens to be pious.",
+    "expected": 0,
+    "p_class1": 0.031,
+    "correct": 1
+   },
+   {
+    "text": "The soul has three parts: the reasoning part, the spirited part, and the appetitive part.",
+    "expected": 1,
+    "p_class1": 0.977,
+    "correct": 1
+   },
+   {
+    "text": "The philosopher alone beholds the Form of the Good, and so philosophers must rule the city.",
+    "expected": 1,
+    "p_class1": 0.881,
+    "correct": 1
+   },
+   {
+    "text": "What we call learning is really recollection of what the soul saw before it was born.",
+    "expected": 1,
+    "p_class1": 0.78,
+    "correct": 1
+   },
+   {
+    "text": "The objects of sense are mere images; true being belongs only to the eternal and unchanging Forms.",
+    "expected": 1,
+    "p_class1": 0.979,
+    "correct": 1
+   }
+  ],
+  "S": [
+   {
+    "text": "Yes, by Zeus, that is certainly true, and I agree with you entirely.",
+    "expected": 0,
+    "p_class1": 0.024,
+    "correct": 1
+   },
+   {
+    "text": "I do not follow you; explain again what you mean, for I am quite at a loss.",
+    "expected": 0,
+    "p_class1": 0.174,
+    "correct": 1
+   },
+   {
+    "text": "Then let us examine it together: if what you say is true, must it not follow that the just man is also wise?",
+    "expected": 1,
+    "p_class1": 0.855,
+    "correct": 1
+   },
+   {
+    "text": "Come now, my friend, answer me this one question and then we shall see whether your account holds.",
+    "expected": 1,
+    "p_class1": 0.868,
+    "correct": 1
+   }
+  ]
+ }
+}
